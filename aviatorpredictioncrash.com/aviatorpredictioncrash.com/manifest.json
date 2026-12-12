@@ -1,0 +1,32 @@
+{
+  "name": "Crash Predictor",
+  "short_name": "Crash Predictor",
+  "description": "Crash Predictor — Prédictions crash game en temps réel.",
+  "start_url": "/form/bookmaker_choice.php?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#ff6b00",
+  "background_color": "#080508",
+  "lang": "fr-FR",
+  "dir": "ltr",
+  "version": "3.0.0",
+  "icons": [
+    { "src": "/image/2em.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/image/2em.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "/image/2em.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/image/2em.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "categories": ["games", "entertainment"],
+  "keywords": ["crash predictor", "crash", "crash game", "predictions"],
+  "shortcuts": [
+    {
+      "name": "Crash Predictor",
+      "short_name": "Jouer",
+      "description": "Accéder à Crash Predictor",
+      "url": "/form/bookmaker_choice.php?source=shortcut",
+      "icons": [{ "src": "/image/2em.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ],
+  "prefer_related_applications": false
+}
